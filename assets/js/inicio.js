@@ -18,3 +18,21 @@
     els.forEach(function(e){io.observe(e)});
   }else{els.forEach(function(e){e.classList.add('in')})}
 })();
+
+/* Precios: cambia entre mensual y anual */
+(function(){
+  var bs=document.querySelectorAll('.billing button');
+  if(!bs.length)return;
+  function modo(m){
+    bs.forEach(function(b){b.classList.toggle('on',b.dataset.m===m)});
+    document.querySelectorAll('.amt').forEach(function(e){e.textContent=e.dataset[m]});
+    document.querySelectorAll('.per').forEach(function(e){
+      var l=document.documentElement.lang==='en'?'en':'es';
+      e.setAttribute('data-es',m==='m'?'/mes':'/año');
+      e.setAttribute('data-en',m==='m'?'/month':'/year');
+      e.textContent=e.getAttribute('data-'+l);
+    });
+  }
+  bs.forEach(function(b){b.addEventListener('click',function(){modo(b.dataset.m)})});
+  modo('m');
+})();
