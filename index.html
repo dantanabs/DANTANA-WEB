@@ -1,117 +1,104 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="DANTANA desarrolla tecnología para ayudar a los restaurantes a gestionar mejor y tomar decisiones con criterio.">
-  <meta name="theme-color" content="#18372e">
-  <title>DANTANA — Tecnología para hacer avanzar tu restaurante</title>
-  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/styles.css">
-  <script defer src="assets/js/site-config.js"></script>
-  <script defer src="assets/js/language.js"></script>
-  <script defer src="assets/js/main.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DANTANA · Tecnología para gestionar mejor tu restaurante</title>
+<meta name="description" content="DANTANA Mesa: TPV, cocina, reservas, escandallos y control de costes para restaurantes. Funciona en ordenador, tablet y móvil.">
+<meta name="theme-color" content="#18372e">
+<meta property="og:title" content="DANTANA · Gestión y rentabilidad para restaurantes">
+<meta property="og:description" content="TPV, cocina, reservas y escandallos en un solo sistema. Ordenador, tablet y móvil.">
+<meta property="og:image" content="assets/capturas/d_inicio.webp">
+<link rel="stylesheet" href="assets/css/inicio.css">
 </head>
 <body>
-  <a class="skip-link" href="#contenido" data-i18n="skip">Saltar al contenido</a>
-  <header class="site-header">
-    <a class="wordmark" href="index.html" aria-label="DANTANA, inicio">DANTANA<span>®</span></a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" data-i18n-aria="menuOpen" aria-label="Abrir menú"><span></span><span></span></button>
-    <nav id="primary-nav" class="primary-nav" aria-label="Navegación principal">
-      <a href="#ecosistema" data-i18n="navSolutions">Soluciones</a>
-      <a href="pages/mesa.html">DANTANA Mesa</a>
-      <a href="pages/empresa.html" data-i18n="navCompany">Empresa</a>
-      <a href="pages/contacto.html" data-i18n="navContact">Contacto</a>
-      <label class="language-picker"><span class="sr-only" data-i18n="language">Idioma</span>
-        <select id="language-select" aria-label="Language"><option value="es">ES</option><option value="en">EN</option></select>
-      </label>
-      <a class="nav-cta" href="pages/mesa.html#demo" data-i18n="navDemo">Probar DANTANA</a>
-    </nav>
-  </header>
+<header class="nav" id="top"><div class="wrap nav-in">
+<a class="brand" href="index.html" aria-label="DANTANA"><span class="mark" aria-hidden="true"></span><span>DANTANA</span></a>
+<nav class="links" id="menu">
+<a href="#ecosistema"><span class="t " data-es="Soluciones" data-en="Solutions">Soluciones</span></a>
+<a href="pages/mesa.html">DANTANA Mesa</a>
+<a href="pages/empresa.html"><span class="t " data-es="Empresa" data-en="Company">Empresa</span></a>
+<a href="pages/contacto.html"><span class="t " data-es="Contacto" data-en="Contact">Contacto</span></a>
+</nav>
+<div class="nav-r"><button class="lang" id="lang" type="button" aria-label="Idioma / Language">EN</button>
+<a class="btn btn-sm" href="pages/mesa.html#demo"><span class="t " data-es="Probar DANTANA" data-en="Try DANTANA">Probar DANTANA</span></a>
+<button class="burger" id="burger" type="button" aria-label="Menú" aria-expanded="false"><span></span><span></span></button></div>
+</div></header>
 
-  <main id="contenido">
-    <section class="hero section-shell">
-      <div class="hero-copy">
-        <p class="eyebrow" data-i18n="heroEyebrow">TECNOLOGÍA CON PROPÓSITO · DANTANA BS</p>
-        <h1 data-i18n="heroTitle">Tu restaurante merece una gestión que esté a la altura.</h1>
-        <p class="hero-lede" data-i18n="heroText">Creamos tecnología para simplificar el día a día, comprender mejor el negocio y tomar decisiones con más criterio.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="pages/mesa.html" data-i18n="heroPrimary">Descubre DANTANA Mesa <span aria-hidden="true">↗</span></a>
-          <a class="text-link" href="#filosofia" data-i18n="heroSecondary">Conoce nuestra visión <span aria-hidden="true">→</span></a>
-        </div>
-        <p class="hero-note" data-i18n="heroNote">Soluciones pensadas para la realidad de la restauración.</p>
-      </div>
-      <div class="hero-art" aria-label="Composición conceptual de gestión de restaurante">
-        <div class="art-kicker" data-i18n="artKicker">GESTIÓN · CONTROL · RENTABILIDAD</div>
-        <div class="dashboard-card">
-          <div class="dashboard-top"><span class="mini-brand">DANTANA <i>MESA</i></span><span class="live-dot" data-i18n="conceptView">VISTA CONCEPTUAL</span></div>
-          <div class="dashboard-heading"><span data-i18n="overview">Resumen del negocio</span><b>↗</b></div>
-          <div class="dashboard-metrics">
-            <div><small data-i18n="salesToday">VENTAS HOY</small><strong>1.284 €</strong><em data-i18n="illustrative">Dato ilustrativo</em></div>
-            <div><small data-i18n="foodCost">FOOD COST</small><strong>27,4 %</strong><em class="metric-good" data-i18n="illustrative">Dato ilustrativo</em></div>
-          </div>
-          <div class="chart-label"><span data-i18n="weeklyActivity">Actividad semanal</span><span> L–D </span></div>
-          <div class="bar-chart" aria-hidden="true"><i style="height:34%"></i><i style="height:51%"></i><i style="height:43%"></i><i style="height:72%"></i><i style="height:61%"></i><i style="height:88%"></i><i style="height:68%"></i></div>
-          <div class="dashboard-foot"><span>● <span data-i18n="connected">Sistema preparado</span></span><span>DANTANA BS</span></div>
-        </div>
-        <div class="art-caption" data-i18n="artCaption">Una visión más clara de cada decisión.</div>
-      </div>
-    </section>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div class="hero-copy">
+<p class="pill"><span class="t " data-es="Gestión y rentabilidad para restaurantes" data-en="Management and profitability for restaurants">Gestión y rentabilidad para restaurantes</span></p>
+<h1><span class="t " data-es="Tu restaurante merece una gestión
+que esté a la altura." data-en="Your restaurant deserves management
+that measures up.">Tu restaurante merece una gestión
+que esté a la altura.</span></h1>
+<p class="sub"><span class="t " data-es="TPV, cocina, reservas y escandallos en un solo sistema. Controla la sala en tiempo real y entiende tus números, desde el ordenador, la tablet o el móvil." data-en="POS, kitchen, bookings and recipe costing in one system. Follow the dining room in real time and understand your numbers, from computer, tablet or phone.">TPV, cocina, reservas y escandallos en un solo sistema. Controla la sala en tiempo real y entiende tus números, desde el ordenador, la tablet o el móvil.</span></p>
+<div class="cta"><a class="btn" href="pages/mesa.html#demo"><span class="t " data-es="Probar DANTANA" data-en="Try DANTANA">Probar DANTANA</span></a><a class="btn btn-ghost" href="pages/mesa.html"><span class="t " data-es="Descubre DANTANA Mesa ↗" data-en="Discover DANTANA Mesa ↗">Descubre DANTANA Mesa ↗</span></a></div>
+<ul class="chips"><li><span class="t " data-es="Ordenador" data-en="Computer">Ordenador</span></li><li>Tablet</li><li><span class="t " data-es="Móvil" data-en="Phone">Móvil</span></li><li><span class="t " data-es="Tiempo real" data-en="Real time">Tiempo real</span></li></ul>
+</div>
+<div class="hero-art" aria-label="DANTANA en ordenador, tablet y móvil">
+<figure class="dev dev-laptop a-laptop"><div class="screen"><img src="assets/capturas/d_inicio.webp" alt="Pantalla de inicio de DANTANA con la sala en tiempo real" loading="lazy" decoding="async"></div></figure>
+<figure class="dev dev-tablet a-tablet"><div class="screen"><img src="assets/capturas/t_tpv.webp" alt="TPV de DANTANA en una tablet" loading="lazy" decoding="async"></div></figure>
+<figure class="dev dev-phone a-phone"><div class="screen"><img src="assets/capturas/m_camarero.webp" alt="DANTANA en un móvil" loading="lazy" decoding="async"></div></figure>
+</div>
+</div>
+<p class="wrap note"><span class="t " data-es="Capturas reales de DANTANA con datos de demostración." data-en="Real DANTANA screenshots with demo data.">Capturas reales de DANTANA con datos de demostración.</span></p>
+</section>
 
-    <section class="intro-band">
-      <div class="section-shell intro-grid">
-        <p class="eyebrow" data-i18n="introEyebrow">MENOS COMPLEJIDAD. MÁS CONTROL.</p>
-        <h2 data-i18n="introTitle">La tecnología tiene sentido cuando resuelve problemas reales.</h2>
-        <p data-i18n="introText">En restauración, cada servicio cuenta. Por eso diseñamos herramientas que conectan las operaciones del restaurante con la información que necesitas para gestionarlo mejor.</p>
-      </div>
-    </section>
+<section class="statement"><div class="wrap"><h2 class="reveal"><span class="t " data-es="La tecnología tiene sentido
+cuando resuelve problemas reales." data-en="Technology makes sense
+when it solves real problems.">La tecnología tiene sentido
+cuando resuelve problemas reales.</span></h2></div></section>
 
-    <section id="ecosistema" class="section-shell ecosystem section-pad">
-      <div class="section-heading">
-        <div><p class="eyebrow" data-i18n="ecosystemEyebrow">EL ECOSISTEMA DANTANA</p><h2 data-i18n="ecosystemTitle">Herramientas para avanzar.</h2></div>
-        <p data-i18n="ecosystemText">Un ecosistema en evolución, construido con una misma idea: tecnología útil, clara y cercana.</p>
-      </div>
-      <article class="product-feature">
-        <div class="product-copy">
-          <p class="product-index">01 / PRODUCTO</p>
-          <h3>DANTANA<br><em>Mesa</em></h3>
-          <p data-i18n="mesaDescription">Gestión de restaurante que conecta sala, comandas, cocina, compras y control de rentabilidad.</p>
-          <ul class="feature-list">
-            <li data-i18n="mesaFeature1">TPV, sala y comandas</li>
-            <li data-i18n="mesaFeature2">Escandallos y Food Cost</li>
-            <li data-i18n="mesaFeature3">Compras, producción y almacén</li>
-          </ul>
-          <a class="text-link text-link-light" href="pages/mesa.html" data-i18n="mesaLink">Conocer DANTANA Mesa <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="product-visual">
-          <div class="visual-window"><div class="window-bar"><i></i><i></i><i></i><span>DANTANA MESA</span></div><div class="visual-body"><aside><b></b><b></b><b></b><b></b></aside><div class="visual-main"><div class="visual-line wide"></div><div class="visual-line"></div><div class="visual-panels"><i></i><i></i><i></i></div><div class="visual-table"><i></i><i></i><i></i><i></i></div></div></div></div>
-          <span class="visual-caption" data-i18n="visualCaption">Representación visual · interfaz en evolución</span>
-        </div>
-      </article>
-      <div class="future-products">
-        <article><span>02 / EN DESARROLLO</span><h3>DANTANA Voice</h3><p data-i18n="voiceTeaser">Una nueva forma de interactuar con la información y las operaciones del negocio.</p></article>
-        <article><span>03 / INNOVACIÓN</span><h3>DANTANA Studio</h3><p data-i18n="studioTeaser">Investigación y exploración de nuevas posibilidades tecnológicas.</p></article>
-      </div>
-    </section>
+<section class="feature" id="sala"><div class="wrap feature-grid">
+<div class="copy reveal"><p class="eyebrow"><span class="t " data-es="Sala" data-en="Dining room">Sala</span></p><h2><span class="t " data-es="Toda la sala, de un vistazo" data-en="The whole dining room at a glance">Toda la sala, de un vistazo</span></h2><p class="lead"><span class="t " data-es="Mesas ocupadas, platos servidos y cuánto lleva esperando el plato más antiguo. Se actualiza solo, sin recargar, en la tablet del camarero o en la pantalla del encargado." data-en="Occupied tables, dishes served and how long the oldest dish has been waiting. It updates by itself, on the waiter&#x27;s tablet or the manager&#x27;s screen.">Mesas ocupadas, platos servidos y cuánto lleva esperando el plato más antiguo. Se actualiza solo, sin recargar, en la tablet del camarero o en la pantalla del encargado.</span></p><ul class="ticks"><li><span class="t " data-es="Mesas ocupadas y avance del servicio" data-en="Occupied tables and service progress">Mesas ocupadas y avance del servicio</span></li><li><span class="t " data-es="Platos esperando en cocina y listos para servir" data-en="Dishes waiting in the kitchen and ready to serve">Platos esperando en cocina y listos para servir</span></li><li><span class="t " data-es="Pensado para tocar con el dedo" data-en="Designed for touch">Pensado para tocar con el dedo</span></li></ul></div>
+<div class="shot reveal"><figure class="dev dev-tablet-v "><div class="screen"><img src="assets/capturas/t_camarero.webp" alt="Pantalla de camarero en una tablet vertical" loading="lazy" decoding="async"></div></figure></div></div></section>
 
-    <section id="filosofia" class="philosophy">
-      <div class="section-shell philosophy-grid">
-        <p class="eyebrow" data-i18n="philosophyEyebrow">NUESTRA FORMA DE ENTENDER LA TECNOLOGÍA</p>
-        <div><h2 data-i18n="philosophyTitle">Cercana en el trato. Exigente en la solución.</h2><p data-i18n="philosophyText">Escuchamos cómo funciona cada negocio, entendemos sus dificultades y convertimos esa realidad en herramientas prácticas. Sin complicar lo que debería ser sencillo.</p></div>
-      </div>
-    </section>
+<section class="feature flip" id="tpv"><div class="wrap feature-grid">
+<div class="copy reveal"><p class="eyebrow"><span class="t " data-es="TPV" data-en="POS">TPV</span></p><h2><span class="t " data-es="Un TPV táctil, rápido y claro" data-en="A fast, clear touch POS">Un TPV táctil, rápido y claro</span></h2><p class="lead"><span class="t " data-es="Elige la mesa, toca los platos y la comanda llega a cocina. Las mesas reservadas se marcan solas y cada plato puede llevar su foto." data-en="Pick the table, tap the dishes and the order reaches the kitchen. Reserved tables are flagged automatically and every dish can carry its photo.">Elige la mesa, toca los platos y la comanda llega a cocina. Las mesas reservadas se marcan solas y cada plato puede llevar su foto.</span></p><ul class="ticks"><li><span class="t " data-es="Mesas libres, reservadas y ocupadas con un color" data-en="Free, reserved and occupied tables, colour-coded">Mesas libres, reservadas y ocupadas con un color</span></li><li><span class="t " data-es="Notas para cocina en cada plato" data-en="Kitchen notes on every dish">Notas para cocina en cada plato</span></li><li><span class="t " data-es="Menú del día con precio cerrado" data-en="Set-price daily menu">Menú del día con precio cerrado</span></li></ul></div>
+<div class="shot reveal"><figure class="dev dev-laptop "><div class="screen"><img src="assets/capturas/d_tpv.webp" alt="TPV de DANTANA en ordenador" loading="lazy" decoding="async"></div></figure></div></div></section>
 
-    <section class="closing-cta section-shell">
-      <p class="eyebrow" data-i18n="closingEyebrow">EMPECEMOS POR TU RESTAURANTE</p>
-      <h2 data-i18n="closingTitle">Descubre una forma más clara de gestionar.</h2>
-      <p data-i18n="closingText">Conoce DANTANA Mesa y explora su enfoque de gestión y rentabilidad.</p>
-      <a class="button button-dark" href="pages/mesa.html#demo" data-i18n="closingButton">Explorar la demo <span aria-hidden="true">↗</span></a>
-    </section>
-  </main>
+<section class="feature" id="cocina"><div class="wrap feature-grid">
+<div class="copy reveal"><p class="eyebrow"><span class="t " data-es="Cocina" data-en="Kitchen">Cocina</span></p><h2><span class="t " data-es="Una cocina sin papeles" data-en="A paperless kitchen">Una cocina sin papeles</span></h2><p class="lead"><span class="t " data-es="Cada plato aparece en la pantalla de cocina o de barra con su mesa y su tiempo de espera. Un toque para empezar y otro para marcarlo como preparado." data-en="Every dish shows on the kitchen or bar screen with its table and waiting time. One tap to start and another to mark it ready.">Cada plato aparece en la pantalla de cocina o de barra con su mesa y su tiempo de espera. Un toque para empezar y otro para marcarlo como preparado.</span></p><ul class="ticks"><li><span class="t " data-es="Cocina y barra por separado" data-en="Kitchen and bar, separately">Cocina y barra por separado</span></li><li><span class="t " data-es="Aviso visual cuando un plato tarda demasiado" data-en="Visual warning when a dish takes too long">Aviso visual cuando un plato tarda demasiado</span></li><li><span class="t " data-es="El camarero ve al instante lo que está listo" data-en="Waiters see what is ready instantly">El camarero ve al instante lo que está listo</span></li></ul></div>
+<div class="shot reveal"><figure class="dev dev-tablet "><div class="screen"><img src="assets/capturas/t_cocina.webp" alt="Pantalla de cocina en una tablet" loading="lazy" decoding="async"></div></figure></div></div></section>
 
-  <footer class="site-footer">
-    <div class="section-shell footer-main"><a class="wordmark wordmark-light" href="index.html">DANTANA<span>®</span></a><p data-i18n="footerLine">Tecnología para hacer avanzar los negocios.</p><div class="footer-links"><a href="pages/empresa.html" data-i18n="navCompany">Empresa</a><a href="pages/contacto.html" data-i18n="navContact">Contacto</a></div></div>
-    <div class="section-shell footer-bottom"><span>© <span id="year"></span> DANTANA BS</span><span data-i18n="footerTag">Business System</span></div>
-  </footer>
-</body>
-</html>
+<section class="feature flip" id="reservas"><div class="wrap feature-grid">
+<div class="copy reveal"><p class="eyebrow"><span class="t " data-es="Reservas" data-en="Bookings">Reservas</span></p><h2><span class="t " data-es="Reservas bajo control" data-en="Bookings under control">Reservas bajo control</span></h2><p class="lead"><span class="t " data-es="Apunta cada reserva con nombre, teléfono, personas y notas. Asigna mesa sin solapes y mira quién llega hoy. Cuando llega el cliente, un toque." data-en="Log each booking with name, phone, party size and notes. Assign tables without overlaps and see who is coming today. When guests arrive, one tap.">Apunta cada reserva con nombre, teléfono, personas y notas. Asigna mesa sin solapes y mira quién llega hoy. Cuando llega el cliente, un toque.</span></p><ul class="ticks"><li><span class="t " data-es="Mesas sin dobles reservas" data-en="No double-booked tables">Mesas sin dobles reservas</span></li><li><span class="t " data-es="Duración configurable" data-en="Configurable duration">Duración configurable</span></li><li><span class="t " data-es="Notas para alergias o cumpleaños" data-en="Notes for allergies or birthdays">Notas para alergias o cumpleaños</span></li></ul></div>
+<div class="shot reveal"><figure class="dev dev-laptop "><div class="screen"><img src="assets/capturas/d_reservas.webp" alt="Agenda de reservas de DANTANA" loading="lazy" decoding="async"></div></figure></div></div></section>
+
+<section class="feature" id="costes"><div class="wrap feature-grid">
+<div class="copy reveal"><p class="eyebrow"><span class="t " data-es="Costes" data-en="Costs">Costes</span></p><h2><span class="t " data-es="Entiende cuánto ganas con cada plato" data-en="Know what each dish really earns">Entiende cuánto ganas con cada plato</span></h2><p class="lead"><span class="t " data-es="Escandallos y food cost al día. Si un ingrediente sube de precio, DANTANA te avisa y te dice qué platos y cuánto afecta cada mes." data-en="Up-to-date recipe costing and food cost. If an ingredient gets pricier, DANTANA warns you and shows which dishes are affected and by how much each month.">Escandallos y food cost al día. Si un ingrediente sube de precio, DANTANA te avisa y te dice qué platos y cuánto afecta cada mes.</span></p><ul class="ticks"><li><span class="t " data-es="Food cost frente a tu objetivo" data-en="Food cost against your target">Food cost frente a tu objetivo</span></li><li><span class="t " data-es="Alertas de subida de precios" data-en="Price-rise alerts">Alertas de subida de precios</span></li><li><span class="t " data-es="Compras, almacén y facturas en el mismo sitio" data-en="Purchasing, stock and invoices in one place">Compras, almacén y facturas en el mismo sitio</span></li></ul></div>
+<div class="shot reveal"><figure class="dev dev-laptop "><div class="screen"><img src="assets/capturas/d_dashboard.webp" alt="Panel de rentabilidad con food cost y alertas" loading="lazy" decoding="async"></div></figure></div></div></section>
+
+<section class="eco" id="ecosistema"><div class="wrap">
+<p class="eyebrow center"><span class="t " data-es="Soluciones" data-en="Solutions">Soluciones</span></p>
+<h2 class="center"><span class="t " data-es="Un ecosistema que crece contigo" data-en="An ecosystem that grows with you">Un ecosistema que crece contigo</span></h2>
+<div class="cards">
+<a class="card card-main" href="pages/mesa.html"><span class="num">01</span><h3>DANTANA Mesa</h3><p><span class="t " data-es="Gestión integral del restaurante: TPV, escandallos y food cost, compras, producción y almacén." data-en="Complete restaurant management: POS, recipe costing and food cost, purchasing, production and stock.">Gestión integral del restaurante: TPV, escandallos y food cost, compras, producción y almacén.</span></p><span class="go"><span class="t " data-es="Conocer DANTANA Mesa ↗" data-en="Explore DANTANA Mesa ↗">Conocer DANTANA Mesa ↗</span></span></a>
+<div class="card"><span class="num">02</span><h3>DANTANA Voice</h3><span class="tag"><span class="t " data-es="En desarrollo" data-en="In development">En desarrollo</span></span><p><span class="t " data-es="Gestión por voz para quien tiene las manos ocupadas." data-en="Voice control for people whose hands are busy.">Gestión por voz para quien tiene las manos ocupadas.</span></p></div>
+<div class="card"><span class="num">03</span><h3>DANTANA Studio</h3><p><span class="t " data-es="Investigación y exploración de nuevas ideas para la hostelería." data-en="Research and exploration of new ideas for hospitality.">Investigación y exploración de nuevas ideas para la hostelería.</span></p></div>
+</div></div></section>
+
+<section class="values" id="filosofia"><div class="wrap">
+<h2 class="reveal"><span class="t " data-es="Cercana en el trato.
+Exigente en la solución." data-en="Close in how we work.
+Demanding in what we build.">Cercana en el trato.
+Exigente en la solución.</span></h2>
+<a class="link" href="#filosofia"><span class="t " data-es="Conoce nuestra visión →" data-en="Our vision →">Conoce nuestra visión →</span></a>
+</div></section>
+
+<section class="closing" id="demo"><div class="wrap">
+<h2><span class="t " data-es="Descubre una forma más clara de gestionar" data-en="Discover a clearer way to manage">Descubre una forma más clara de gestionar</span></h2>
+<a class="btn btn-light" href="pages/mesa.html#demo"><span class="t " data-es="Explorar la demo ↗" data-en="Explore the demo ↗">Explorar la demo ↗</span></a>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap foot-in">
+<div><a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span><span>DANTANA</span></a><p><span class="t " data-es="Tecnología para hacer avanzar los negocios." data-en="Technology to move businesses forward.">Tecnología para hacer avanzar los negocios.</span></p></div>
+<nav><a href="pages/empresa.html"><span class="t " data-es="Empresa" data-en="Company">Empresa</span></a><a href="pages/contacto.html"><span class="t " data-es="Contacto" data-en="Contact">Contacto</span></a></nav>
+<p class="copy">© DANTANA BS Business System</p>
+</div></footer>
+
+<script src="assets/js/inicio.js" defer></script>
+</body></html>
